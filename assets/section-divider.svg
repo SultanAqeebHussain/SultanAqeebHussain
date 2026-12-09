@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" width="1280" height="24" role="img" aria-label="Decorative divider">
+  <defs>
+    <linearGradient id="lineLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0078D4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0078D4" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="11" width="600" height="1.5" fill="url(#lineLeft)"/>
+  <rect x="680" y="11" width="600" height="1.5" fill="url(#lineRight)"/>
+  <rect x="620" y="6" width="12" height="12" rx="2" transform="rotate(45 626 12)" fill="#22D3EE" fill-opacity="0.85"/>
+</svg>
